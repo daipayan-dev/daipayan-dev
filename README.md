@@ -1,14 +1,11 @@
 
 # 👋 Hi, I'm Daipayan Roy
 
-### Data & AI Engineer | Databricks | Generative AI
-
 <p align="center">
   <img src="assets/profile-banner.png" width="100%" alt="Daipayan Roy - Data and AI Engineer">
 </p>
 
 <p align="center">
-  <b>Building Intelligent Data Platforms. Turning Data into Impact.</b>
 </p>
 
 ---
@@ -132,7 +129,7 @@ I'm a **Data & AI Engineer** passionate about building scalable data platforms a
   <a href="https://github.com/daipayan-dev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/daipayan-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
