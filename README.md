@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Daipayan Roy 👋
 
-<!--
-**daipayan-dev/daipayan-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data & AI Engineer | Databricks | Apache Spark | Generative AI
 
-Here are some ideas to get you started:
+I enjoy building scalable data engineering solutions and intelligent AI applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is on turning complex data and AI concepts into practical, production-oriented solutions.
+
+### 🚀 What I Work With
+
+- **Data Engineering:** Apache Spark, PySpark, SQL, ETL/ELT
+- **Lakehouse:** Databricks, Delta Lake, Unity Catalog
+- **Cloud:** Cloud data platforms and services
+- **AI & GenAI:** RAG, LLMs, LangChain, Multi-Agent Systems
+- **Programming:** Python, SQL
+
+### 🔨 Featured Projects
+
+- Food Nutrition RAG Assistant
+- LangChain Multi-Agent Research System
+- Databricks Lakehouse Engineering Projects
+
+### 📚 What I Share
+
+I create practical tutorials and hands-on demonstrations through my YouTube channel:
+
+**One Byte at a Time**
+
+Making Data & AI Simple, One Byte at a Time.
+
+### 🤝 Let's Connect
+
+- GitHub: https://github.com/daipayan-dev
+- YouTube: One Byte at a Time
