@@ -1,6 +1,3 @@
-
-# 👋 Hi, I'm Daipayan Roy
-
 <p align="center">
   <img src="assets/profile-banner.png" width="100%" alt="Daipayan Roy - Data and AI Engineer">
 </p>
