@@ -1,136 +1,45 @@
-<p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Daipayan Roy - Data and AI Engineer">
-</p>
+![Daipayan Roy - Data and AI Engineer](./assets/profile-banner.png)
 
-<p align="center">
-</p>
+### Data & AI Engineer · Databricks Lakehouse & Agentic Systems
 
----
-
-## 🚀 About Me
-
-I'm a **Data & AI Engineer** passionate about building scalable data platforms and intelligent applications, with **Databricks at the center of my technology stack**.
-
-- ⚡ Building scalable data pipelines using Databricks, PySpark and SQL.
-- 🏗️ Designing modern Lakehouse solutions using Delta Lake.
-- 🔄 Developing efficient ETL/ELT workflows.
-- 🤖 Exploring Generative AI, LLMs, RAG and AI Agents.
-- 📊 Interested in data quality, performance optimization and governance.
+> I design scalable **Databricks Lakehouse** platforms and **agentic AI systems**—turning raw, messy data into reliable pipelines and production-ready LLM workflows.
 
 ---
 
-## 🛠️ Tech Stack
+### Core Expertise
 
-### Data Engineering & Lakehouse
+**Data Engineering & Lakehouse**
+- Architecting end-to-end Lakehouse solutions with **Databricks**, **Delta Lake**, and **Medallion Architecture**
+- Building reliable, high-throughput **ETL/ELT pipelines** using **Apache Spark**, **PySpark**, and **SQL**
+- Enforcing data quality, performance optimization, and governance with **Unity Catalog**
 
-<p>
-  <img src="https://img.shields.io/badge/Databricks-EF3E36?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark">
-  <img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" alt="PySpark">
-  <img src="https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge" alt="Delta Lake">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
-</p>
-
-### Programming & Development
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-</p>
-
-### Generative AI & Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" alt="Generative AI">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow">
-</p>
+**Generative AI & Intelligent Systems**
+- Designing **Retrieval-Augmented Generation (RAG)** pipelines with embeddings and vector search
+- Building **AI agents and agentic workflows** using **LangChain** and modern LLMs
+- Managing model lifecycles, prompt engineering, and evaluation with **MLflow**
 
 ---
 
-## ⚡ Data Engineering & Databricks
+### Tech Stack
 
-<p align="center">
-  <img src="assets/data-engineering.png" width="95%" alt="Data Engineering with Databricks">
-</p>
-
-- Databricks Lakehouse Architecture
-- Apache Spark & PySpark
-- Delta Lake & Medallion Architecture
-- ETL / ELT Pipeline Development
-- Data Transformation & Processing
-- Data Quality & Performance Optimization
-- Unity Catalog & Data Governance
+| Domain | Technologies |
+| :--- | :--- |
+| **Data & Lakehouse** | ![Databricks](https://img.shields.io/badge/Databricks-1f2937?style=flat-square&logo=databricks&logoColor=FF3621) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-1f2937?style=flat-square&logo=apachespark&logoColor=E25A1C) ![PySpark](https://img.shields.io/badge/PySpark-1f2937?style=flat-square&logo=apachespark&logoColor=E25A1C) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-1f2937?style=flat-square&logo=databricks&logoColor=00ADD8) ![SQL](https://img.shields.io/badge/SQL-1f2937?style=flat-square&logo=postgresql&logoColor=4479A1) |
+| **AI & Machine Learning** | ![Generative AI](https://img.shields.io/badge/Generative%20AI-1f2937?style=flat-square&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1f2937?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1f2937?style=flat-square&logo=huggingface&logoColor=FFD21E) ![MLflow](https://img.shields.io/badge/MLflow-1f2937?style=flat-square&logo=mlflow&logoColor=0194E2) |
+| **Engineering & Tools** | ![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=3776AB) ![Git](https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1f2937?style=flat-square&logo=github&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1f2937?style=flat-square&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1f2937?style=flat-square&logo=streamlit&logoColor=FF4B4B) |
 
 ---
 
-## 🤖 Generative AI & Intelligent Applications
-
-<p align="center">
-  <img src="assets/generative-ai.png" width="95%" alt="Generative AI and RAG Architecture">
-</p>
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain & LLM Integration
-- Embeddings & Vector Search
-- AI Agents & Agentic Workflows
-- Prompt Engineering
-- MLflow & Model Lifecycle Management
+### Current Focus
+- Advanced **Apache Spark** tuning and Lakehouse optimization
+- Automated data quality and governance patterns in **Unity Catalog**
+- Productionizing **agentic AI workflows** for end-to-end data engineering
 
 ---
 
-## 🎯 Areas of Interest
+### Connect
 
-| Data Engineering ⚡ | Artificial Intelligence 🤖 |
-|:---|:---|
-| Databricks Lakehouse | Generative AI |
-| Apache Spark & PySpark | Large Language Models |
-| Delta Lake | RAG Applications |
-| ETL / ELT Pipelines | AI Agents |
-| Data Optimization | Vector Search |
-| Unity Catalog | LLM Applications |
+[![GitHub](https://img.shields.io/badge/GitHub-daipayan--dev-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/daipayan-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fdaipayan--dev-1f2937?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/daipayan-dev/)
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daipayan-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daipayan-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=daipayan-dev&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
-</p>
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced Databricks and Lakehouse capabilities.
-- Apache Spark performance optimization.
-- Delta Lake and Unity Catalog.
-- RAG architectures and LLM applications.
-- Agentic AI and intelligent data workflows.
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/daipayan-dev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/daipayan-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
-
-<p align="center">
-  <b>⚡ Turning Data into Intelligence. Building What's Next.</b>
-</p>
+*Scalable data foundations. Intelligent agentic workflows.*
