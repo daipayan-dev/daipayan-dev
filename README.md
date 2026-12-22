@@ -31,4 +31,4 @@ Making Data & AI Simple, One Byte at a Time.
 ### 🤝 Let's Connect
 
 - GitHub: https://github.com/daipayan-dev
-- YouTube: One Byte at a Time
+- Linkedin: https://www.linkedin.com/in/daipayan-dev/
